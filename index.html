@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10271f">
+  <meta name="description" content="Una pequeña sorpresa de Navidad, hecha con cariño.">
+  <title>Para ti ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <main>
+    <section class="welcome screen" id="welcome">
+      <div class="welcome-glow"></div>
+      <p class="eyebrow">UNA PEQUEÑA SORPRESA DE NAVIDAD</p>
+      <div class="hero-star">✦</div>
+      <h1>para mi <em>hermosa</em></h1>
+      <p class="welcome-copy">Hay detalles que no necesitan estar cerca para sentirse bonito.</p>
+      <button class="button button-gold" id="openSurprise">Abrir mi sorpresa <span>♥</span></button>
+      <p class="tiny-note">Hecho especialmente para ti</p>
+    </section>
+
+    <section class="content screen hidden" id="content">
+      <header class="topline"><span>✦ NAVIDAD 2026 ✦</span><span>CON CARIÑO, PARA TI</span></header>
+      <section class="intro">
+        <p class="eyebrow">AUNQUE HAYA KILÓMETROS DE POR MEDIO</p>
+        <h2>Hay alguien que<br><em>me encanta conocer.</em></h2>
+        <p>Y esa persona eres tú. ❤️</p>
+      </section>
+
+      <section class="tree-section">
+        <p class="eyebrow">UN ARBOLITO HECHO CON TUS FOTOS</p>
+        <h2>Un poquito de tu magia</h2>
+        <p class="section-hint">Toca las fotos para verlas más grandes ✨</p>
+        <div class="tree-wrap">
+          <div class="tree-glow"></div>
+          <div class="tree-star">★</div>
+          <div class="tree-photos" id="treePhotos"></div>
+          <div class="tree-trunk"></div>
+          <div class="tree-base"></div>
+        </div>
+      </section>
+
+      <section class="note-section">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir la carta">
+          <div class="envelope-flap"></div>
+          <div class="envelope-heart">♥</div>
+          <div class="envelope-label">Una cartita para ti</div>
+          <span class="tap-hint">Toca para abrir</span>
+        </div>
+        <article class="letter hidden" id="letter">
+          <p class="letter-kicker">PARA TI, MI AMOR</p>
+          <h2>Un detalle a la distancia</h2>
+          <p>Quería regalarte algo diferente esta Navidad, aunque por ahora nos toque estar a kilómetros de distancia.
+
+Sé que todavía tenemos pendiente ese viaje, conocernos en persona y ese abrazo que por ahora queda esperando. Pero mientras llega ese momento, quería recordarte que me gusta mucho lo que estamos construyendo: nuestras conversaciones, nuestras bromas y esa forma tan bonita de acercarnos incluso desde lejos.
+
+Y aunque a veces no lo creas, quiero que sepas que siento algo muy bonito por ti. Me gusta tenerte en mi vida, compartir momentos contigo y seguir descubriendo poco a poco esa persona que hay detrás de la pantalla. No sé qué nos depare el futuro, pero sí sé que me hace mucha ilusión seguir conociéndote y que algún día podamos dejar de contar los kilómetros y simplemente disfrutar de estar juntos.
+
+Por ahora, espero que este pequeño detalle te saque una sonrisa y te recuerde lo especial que eres para mí. ❤️.</p>
+          <p class="letter-sign">Feliz Navidad, bonita. ❤️<br><span>Ojalá la próxima sea cerquita.</span></p>
+        </article>
+      </section>
+
+      <section class="gift-section">
+        <p class="eyebrow">TODAVÍA HAY UNA COSITA MÁS</p>
+        <h2>¿Abres tu regalito?</h2>
+        <button class="gift" id="giftButton" aria-label="Abrir regalo"><span class="gift-bow">✦</span><span class="gift-box">🎁</span></button>
+        <p class="gift-message hidden" id="giftMessage">Mi deseo es que pronto podamos cambiar los mensajes por una sonrisa frente a frente. Hasta entonces, te mando un abrazo enorme. ❤️</p>
+      </section>
+      <footer>Hecho con cariño y un poquito de espíritu navideño ✨</footer>
+    </section>
+  </main>
+
+  <div class="photo-modal hidden" id="photoModal" role="dialog" aria-modal="true" aria-label="Fotografía ampliada">
+    <button class="modal-close" id="closeModal" aria-label="Cerrar">×</button>
+    <img id="modalImage" src="" alt="Fotografía ampliada">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
